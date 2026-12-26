@@ -4,7 +4,6 @@ import UniformTypeIdentifiers
 import Foundation
 import Combine
 
-// MARK: - Uygulama
 
 @main
 struct BootCraftApp: App {
@@ -16,7 +15,6 @@ struct BootCraftApp: App {
     }
 }
 
-// MARK: - Modeller
 
 nonisolated enum FileSystem: String, CaseIterable, Identifiable, Sendable {
     case fat32 = "FAT32", ntfs = "NTFS", exfat = "exFAT"
@@ -66,7 +64,7 @@ nonisolated struct LogLine: Identifiable, Sendable {
     let kind: LogKind
 }
 
-// MARK: - Yardımcılar
+
 
 nonisolated struct Fail: LocalizedError, Sendable {
     let msg: String
@@ -330,7 +328,6 @@ nonisolated func copyFileWithProgress(
     }.value
 }
 
-// MARK: - İş Mantığı
 
 @MainActor
 final class USBMaker: ObservableObject {
